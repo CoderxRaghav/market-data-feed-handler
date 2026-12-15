@@ -1,0 +1,51 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pipeline: feed.bin to parser to book builder to backtester">
+  <defs>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="260" rx="24" fill="#0b1020"/>
+  <text x="40" y="42" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b" letter-spacing="3">DATA FLOW</text>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="40" y="70" width="220" height="120" rx="18" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+    <text x="150" y="116" font-size="22" font-weight="700" fill="#ffffff">feed.bin</text>
+    <text x="150" y="144" font-size="14" fill="#94a3b8">binary exchange feed</text>
+    <text x="150" y="168" font-size="14" font-weight="600" fill="#22d3ee">mmap · 29 MB</text>
+
+    <rect x="340" y="70" width="220" height="120" rx="18" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+    <text x="450" y="116" font-size="22" font-weight="700" fill="#ffffff">Parser</text>
+    <text x="450" y="144" font-size="14" fill="#94a3b8">zero-copy · template handler</text>
+    <text x="450" y="168" font-size="14" font-weight="600" fill="#22d3ee">~11 ns / msg</text>
+
+    <rect x="640" y="70" width="220" height="120" rx="18" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+    <text x="750" y="116" font-size="22" font-weight="700" fill="#ffffff">Book Builder</text>
+    <text x="750" y="144" font-size="14" fill="#94a3b8">add · cancel · execute · replace</text>
+    <text x="750" y="168" font-size="14" font-weight="600" fill="#22d3ee">4.18M msgs/s</text>
+
+    <rect x="940" y="70" width="220" height="120" rx="18" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+    <text x="1050" y="116" font-size="22" font-weight="700" fill="#ffffff">Backtester</text>
+    <text x="1050" y="144" font-size="14" fill="#94a3b8">strategy · fills · PnL</text>
+    <text x="1050" y="168" font-size="14" font-weight="600" fill="#22d3ee">4.41M msgs/s</text>
+  </g>
+
+  <g stroke="#334155" stroke-width="2" stroke-dasharray="4 6">
+    <line x1="260" y1="130" x2="338" y2="130"/><line x1="560" y1="130" x2="638" y2="130"/><line x1="860" y1="130" x2="938" y2="130"/>
+  </g>
+  <g fill="#64748b">
+    <path d="M328 124 L338 130 L328 136 Z"/><path d="M628 124 L638 130 L628 136 Z"/><path d="M928 124 L938 130 L928 136 Z"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle r="5" fill="#22d3ee"><animateMotion dur="1.8s" repeatCount="indefinite" path="M260 130 L338 130"/></circle>
+    <circle r="5" fill="#a78bfa"><animateMotion dur="1.8s" begin="-0.9s" repeatCount="indefinite" path="M260 130 L338 130"/></circle>
+    <circle r="5" fill="#22d3ee"><animateMotion dur="1.8s" repeatCount="indefinite" path="M560 130 L638 130"/></circle>
+    <circle r="5" fill="#a78bfa"><animateMotion dur="1.8s" begin="-0.9s" repeatCount="indefinite" path="M560 130 L638 130"/></circle>
+    <circle r="5" fill="#22d3ee"><animateMotion dur="1.8s" repeatCount="indefinite" path="M860 130 L938 130"/></circle>
+    <circle r="5" fill="#a78bfa"><animateMotion dur="1.8s" begin="-0.9s" repeatCount="indefinite" path="M860 130 L938 130"/></circle>
+  </g>
+</svg>

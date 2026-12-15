@@ -1,0 +1,36 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Key numbers">
+  <defs>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0s" fill="freeze"/>
+      <rect x="30" y="15" width="270" height="120" rx="16" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+      <text x="165" y="78" font-size="42" font-weight="800" fill="url(#num)">89.6M/s</text>
+      <text x="165" y="110" font-size="14" fill="#94a3b8">Parse throughput</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.2s" fill="freeze"/>
+      <rect x="320" y="15" width="270" height="120" rx="16" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+      <text x="455" y="78" font-size="42" font-weight="800" fill="url(#num)">4.4M/s</text>
+      <text x="455" y="110" font-size="14" fill="#94a3b8">Full pipeline throughput</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.4s" fill="freeze"/>
+      <rect x="610" y="15" width="270" height="120" rx="16" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+      <text x="745" y="78" font-size="42" font-weight="800" fill="url(#num)">~11 ns</text>
+      <text x="745" y="110" font-size="14" fill="#94a3b8">Parse latency per message</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.6s" fill="freeze"/>
+      <rect x="900" y="15" width="270" height="120" rx="16" fill="#0f172a" stroke="url(#st)" stroke-width="2"/>
+      <text x="1035" y="78" font-size="42" font-weight="800" fill="url(#num)">0</text>
+      <text x="1035" y="110" font-size="14" fill="#94a3b8">ASan + UBSan errors</text>
+    </g>
+  </g>
+</svg>
